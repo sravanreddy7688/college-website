@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <section class="header">  
+        <nav>
+            <a href="home.html"><img src="./images/logo.png" alt="University Logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="bi bi-x" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="bi bi-list" onclick="showMenu()"></i>
+        </nav>
+
+        <div class="text-box">
+            <h1>World's Biggest University</h1>
+            <p>Empowering students with innovation, research, and excellence in education.  
+Join our community of future engineers and leaders making a global impact.</p>
+            <a href="#" class="hero-btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-----course---->
+    <section class="course">
+        <h1>Courses We Offer </h1>
+        <p>Explore our wide range of academic programs designed to shape your future.</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate Programs</h3>
+                <p>Our pre-university courses build a strong foundation in science, commerce, and arts to help students prepare for higher education and professional success.</p>
+
+
+            </div>
+            <div class="course-col">
+                <h3>Undergraduate Degrees</h3>
+                <p>We offer B.Tech programs in Computer Science, Electronics, Mechanical, Civil, and Electrical Engineering — combining theoretical knowledge with practical experience.</p>
+
+            </div>
+            <div class="course-col">
+                <h3>Postgraduate Studies</h3>
+                <p>Our M.Tech and MBA programs focus on innovation, leadership, and research, preparing graduates to excel in both academia and industry.</p>
+
+            </div>
+        </div>
+
+    </section>
+   <section class="campus">
+    <h1>Our Global Campus</h1>
+    <p>Our modern and eco-friendly campuses provide world-class learning environments across major cities.</p>
+
+    <div class="row">
+        <div class="campus-col">
+            <img src="images/london campus.jpg" alt="London Campus">
+            <div class="layer">
+                <h3>LONDON</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="images/newyork campus.jpg" alt="New York Campus">
+            <div class="layer">
+                <h3>NEWYORK</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="images/washington.1.jpg" height="580" alt="Washington Campus">
+            <div class="layer">
+                <h3>WASHINGTON</h3>
+            </div>
+        </div>
+    </div>
+</section>
+<!---Facilities-->
+<section class="facilities">
+    <h1>Our Facilities</h1>
+    <p>Providing students with the best infrastructure and support to succeed.</p>
+    <div class="row">
+        <div class="col">
+            <img src="images/library 1.jpg">
+            <h3>Central Library</h3>
+            <p>Our fully digital library offers a vast collection of books, journals, and e-resources to support academic and research pursuits.</p>
+               
+        </div>
+        <div class="col">
+            <img src="images/play ground 1.jpg">
+            <h3>Sports Complex</h3>
+            <p>We promote physical fitness and teamwork through extensive indoor and outdoor sports facilities including cricket, basketball, and athletics.</p>
+               
+        </div>
+        <div class="col">
+            <img src="images/canteen 1.jpg">
+            <h3>Cafeteria</h3>
+            <p>Our hygienic and spacious cafeteria serves nutritious and delicious meals, ensuring a healthy lifestyle for students and staff.</p>
+               
+        </div>
+    </div>
+
+</section>
+<!------testimonials----->
+
+<section class="testimonials">
+    <h1>What Our Student Says</h1>
+    <p>Hear from our students about their journey with us.</p>
+
+    <div class="row">
+        <div class="testimonials-col">
+            <img src="images/person-girl.jpg">
+            <div>
+                <p>“Studying at Sunrise College has been a life-changing experience. The faculty are supportive, and the hands-on learning helped me secure my dream job.”</p>
+                <h3>Priya Sharma</h3>
+                
+            </div>
+
+        </div>
+        <div class="testimonials-col">
+            <img src="images/person-boy.jpg">
+            <div>
+                <p>“The campus environment encourages innovation and collaboration. I developed strong technical and leadership skills that shaped my career path.”</p>
+                <h3>Ravi Kumar</h3>
+                
+            </div>
+
+        </div>
+    </div>
+</section>
+<!---call to action-->
+
+<section class="cta">
+    <h1>Join Our Online and On-Campus Programs<br>From Anywhere in the World</h1>
+    <a href="#" class="hero-btn">Get in Touch</a>
+</section>
+
+<!---Footer-->
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Sunrise College of Engineering and Technology is dedicated to delivering quality education, research excellence, and holistic student development since 2005.</p>
+    <div class="icons">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-twitter"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-linkedin"></i>
+
+    </div>
+    <p>Made with <i class="bi bi-heart"></i>by sravan reddy</p>
+
+</section>
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+            navLinks.style.opacity= "1";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
